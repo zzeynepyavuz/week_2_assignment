@@ -1,0 +1,25 @@
+Factorial Calculation 
+
+1.The program starts.
+
+2.An integer variable number is defined.
+
+3.The program asks the user to enter a number to calculate its factorial.
+
+4.The user enters the number.
+
+5.An integer variable result is defined and initialized to 1.
+
+6.An integer variable counter is defined.
+
+7.A loop starts from counter = 1 up to number.
+
+8.Inside the loop:
+result = result * counter
+
+9.The loop continues until counter reaches the entered number.
+
+10.After the loop finishes, the program prints the value of result.
+
+11.The program ends.
+

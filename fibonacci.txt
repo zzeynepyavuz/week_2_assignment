@@ -1,0 +1,33 @@
+Fibonacci Number Calculation 
+
+1.The program starts.
+
+2.The user enters a number n.
+
+3.If n is less than 0, the program prints:
+“Fibonacci is not defined for negative numbers.”
+Then the program ends.
+
+4.If n is equal to 0 or 1, the program prints:
+“Fibonacci number at position n is 1.”
+Then the program ends.
+
+5.If n is greater than 1:
+Initialize two variables:
+a = 1
+b = 1
+
+6.Start a loop from i = 2 up to n.
+
+7.Inside the loop:
+Calculate c = a + b
+Assign a = b
+Assign b = c
+
+8.Repeat the loop until i reaches n.
+
+9.After the loop finishes, print:
+“Fibonacci number at position n is b.”
+
+10.The program ends.
+
